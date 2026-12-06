@@ -65,5 +65,10 @@ que3->https://leetcode.com/problems/create-grid-with-exactly-one-path/submission
 15-days-of-code-PHASE3
 DAY1->
 1.BIWEEKLY CONTEST 197
-2.PIYUSH GARG->URL SHORTENING APPLICATION
-3. 
+2.PIYUSH GARG->MVC PATTER
+3. JUMP GAME2 ->leetcode.com/submissions/detail/2210565712/
+Day2->
+1 PIYUSH GARG->URL SHORTENING APPLICATION
+2 SINGLE NUMBER->leetcode.com/submissions/detail/2209787172/
+3 SINGLE NUMBER 2->https://leetcode.com/submissions/detail/2209787172/
+4 MINM POSSIBLE RANGE ->https://leetcode.com/submissions/detail/2209761942/
