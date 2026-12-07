@@ -72,3 +72,5 @@ Day2->
 2 SINGLE NUMBER->leetcode.com/submissions/detail/2209787172/
 3 SINGLE NUMBER 2->https://leetcode.com/submissions/detail/2209787172/
 4 MINM POSSIBLE RANGE ->https://leetcode.com/submissions/detail/2209761942/
+DAY3->
+Q1-> LRU CACHE leetcode.com/problems/lru-cache/submissions/2211508448/
