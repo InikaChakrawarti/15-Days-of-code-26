@@ -78,3 +78,4 @@ q2->https://leetcode.com/submissions/detail/2211246921/
 CODECHEF Monday Munch - DSA Challenge 032
 DAY4->
 FLOOD FILL Q1->https://leetcode.com/problems/flood-fill/submissions/2212091804/
+detonate maximum bombs-> https://leetcode.com/submissions/detail/2212608685/
