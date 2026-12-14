@@ -80,3 +80,8 @@ DAY4->
 FLOOD FILL Q1->https://leetcode.com/problems/flood-fill/submissions/2212091804/
 detonate maximum bombs-> https://leetcode.com/submissions/detail/2212608685/
 subset 2->https://leetcode.com/problems/subsets-ii/submissions/2215277704/
+DAY5-> learning react
+day6->learning react
+swap nodes in pairs->https://leetcode.com/submissions/detail/2215942837/
+rev ll in k group ->https://leetcode.com/problems/reverse-nodes-in-k-group/submissions/2215925249/
+day 7->
