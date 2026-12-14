@@ -86,3 +86,4 @@ day6->learning react
 swap nodes in pairs->https://leetcode.com/submissions/detail/2215942837/
 rev ll in k group ->https://leetcode.com/problems/reverse-nodes-in-k-group/submissions/2215925249/
 day 7->
+building portfolio
