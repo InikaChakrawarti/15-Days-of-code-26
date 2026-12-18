@@ -96,3 +96,4 @@ leetcode weekly contest 532
 min steps to reach target cell->https://leetcode.com/problems/minimum-steps-to-target-cell/submissions/2219148717/
 day 10->
 CODECHEF Monday Munch - DSA Challenge 033
+n queens->https://leetcode.com/problems/n-queens/submissions/2219661114/
