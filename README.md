@@ -97,5 +97,5 @@ min steps to reach target cell->https://leetcode.com/problems/minimum-steps-to-t
 day 10->
 CODECHEF Monday Munch - DSA Challenge 033
 n queens->https://leetcode.com/problems/n-queens/submissions/2219661114/
-day 11->sudoku solver->leetcode.com/problems/sudoku-solver/submissions/2220289816/
+day 11->sudoku solver->https://leetcode.com/problems/sudoku-solver/submissions/2220289816/
 day12->starters 269
